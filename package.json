@@ -1,0 +1,30 @@
+{
+  "name": "buyer-leads-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma:migrate": "prisma migrate dev --name init --preview-feature",
+    "prisma:studio": "prisma studio",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "prisma": "5.14.0",
+    "@prisma/client": "5.14.0",
+    "zod": "3.23.2",
+    "react-hook-form": "7.44.3",
+    "@hookform/resolvers": "3.1.1",
+    "papaparse": "5.4.1"
+  },
+  "devDependencies": {
+    "typescript": "5.5.6",
+    "vitest": "1.4.6",
+    "@types/node": "20.5.1",
+    "@types/react": "18.2.28"
+  }
+}
